@@ -1,0 +1,2868 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "stations": [
+  {
+   "id": "bbc-hausa",
+   "name": "BBC Hausa",
+   "tag": "BBC World Service · Hausa",
+   "state": "International",
+   "group": "intl",
+   "genre": "news",
+   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_hausa_radio",
+   "logo": "",
+   "programs": [
+    {
+     "id": "bbc-safe",
+     "name": "Shirin Safe",
+     "url": "http://kv78.studio24.site:80/bh/shirin-safe.mp3"
+    },
+    {
+     "id": "bbc-hantsi",
+     "name": "Shirin Hantsi",
+     "url": "http://kv78.studio24.site:80/bh/shirin-hantsi.mp3"
+    },
+    {
+     "id": "bbc-rana",
+     "name": "Shirin Rana",
+     "url": "http://kv78.studio24.site:80/bh/shirin-rana.mp3"
+    },
+    {
+     "id": "bbc-yamma",
+     "name": "Shirin Yamma",
+     "url": "http://kv78.studio24.site:80/bh/shirin-yamma.mp3"
+    },
+    {
+     "id": "bbc-raayi",
+     "name": "Ra'ayi Riga",
+     "url": "http://kv78.studio24.site:80/bh/raayi-riga.mp3"
+    }
+   ]
+  },
+  {
+   "id": "dw-hausa",
+   "name": "DW Hausa",
+   "tag": "Deutsche Welle · Hausa",
+   "state": "International",
+   "group": "intl",
+   "genre": "news",
+   "url": "https://stream.zeno.fm/8ptshqanfceuv",
+   "alt": "http://stream.zeno.fm/8ptshqanfceuv",
+   "logo": "",
+   "programs": [
+    {
+     "id": "dw-safe",
+     "name": "Shirin Safe",
+     "url": "https://radiodownloaddw-a.akamaihd.net/encoder/audio/mitschnitt/sendung-hau-morgen.mp3"
+    },
+    {
+     "id": "dw-rana",
+     "name": "Shirin Rana",
+     "url": "https://radiodownloaddw-a.akamaihd.net/encoder/audio/mitschnitt/sendung-hau-mittag.mp3"
+    },
+    {
+     "id": "dw-yamma",
+     "name": "Shirin Yamma",
+     "url": "https://radiodownloaddw-a.akamaihd.net/encoder/audio/mitschnitt/sendung-hau-abend.mp3"
+    }
+   ]
+  },
+  {
+   "id": "rfi-hausa",
+   "name": "RFI Hausa",
+   "tag": "Radio France Internationale · Hausa",
+   "state": "International",
+   "group": "intl",
+   "genre": "news",
+   "url": "https://rfienhaoussa64k.ice.infomaniak.ch/rfienhaoussa-64.mp3",
+   "logo": ""
+  },
+  {
+   "id": "voa-hausa",
+   "name": "VOA Hausa",
+   "tag": "Voice of America · Hausa",
+   "state": "International",
+   "group": "intl",
+   "genre": "news",
+   "url": "https://voa96.akacast.akamaistream.net/7/88/437878/v1/ibb.akacast.akamaistream.net/voa96",
+   "logo": ""
+  },
+  {
+   "id": "arewa-radio-93-1",
+   "name": "Arewa Radio 93.1",
+   "tag": "Kano · Radio",
+   "state": "Kano",
+   "group": "local",
+   "genre": "general",
+   "url": "https://arewa931-atunwadigital.streamguys1.com/arewa931/playlist.m3u8",
+   "logo": "",
+   "featured": true,
+   "alt": "https://arewa931-atunwadigital.streamguys1.com/arewa931"
+  },
+  {
+   "id": "cool-fm-kano",
+   "name": "Cool FM Kano",
+   "tag": "Kano · Music",
+   "state": "Kano",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream-42.zeno.fm/w06t1zvmnfeuv?zs=LW97eFxzTGilOvmu05kbBQ",
+   "logo": "",
+   "featured": true
+  },
+  {
+   "id": "freedom-radio",
+   "name": "Freedom Radio",
+   "tag": "Kano · News & talk",
+   "state": "Kano",
+   "group": "local",
+   "genre": "news",
+   "url": "http://stream.zeno.fm/t8bhnmek8mzuv",
+   "logo": "",
+   "featured": true,
+   "alt": "https://stream.zeno.fm/t8bhnmek8mzuv"
+  },
+  {
+   "id": "dala-fm-88-5",
+   "name": "Dala FM 88.5",
+   "tag": "Kano · Radio",
+   "state": "Kano",
+   "group": "local",
+   "genre": "general",
+   "url": "http://stream.zeno.fm/9zdvuszaanzuv",
+   "logo": "",
+   "featured": true,
+   "alt": "https://stream.zeno.fm/9zdvuszaanzuv"
+  },
+  {
+   "id": "wazobia-fm-kano-95-1",
+   "name": "Wazobia FM Kano 95.1",
+   "tag": "Kano · Music",
+   "state": "Kano",
+   "group": "local",
+   "genre": "music",
+   "url": "https://wazobiafmkano951-atunwadigital.streamguys1.com/wazobiafmkano951",
+   "logo": "",
+   "featured": true
+  },
+  {
+   "id": "raypower-fm",
+   "name": "Raypower FM",
+   "tag": "Kano · Radio",
+   "state": "Kano",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream-24.zeno.fm/zm1u715m0k0uv?zs=UQmB_h2UReWqJs7F82cAyg",
+   "logo": "",
+   "featured": true
+  },
+  {
+   "id": "nasara-fm",
+   "name": "Nasara FM",
+   "tag": "Kano · Radio",
+   "state": "Kano",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream-37.zeno.fm/t9t8e2p3xf8uv?zs=vDjsc0rcQvWpYnx_QfARsw",
+   "logo": "",
+   "featured": true,
+   "alt": "https://stream.zeno.fm/sghuysm5e8zuv"
+  },
+  {
+   "id": "amasco",
+   "name": "Amasco",
+   "tag": "Kano · Radio",
+   "state": "Kano",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/sjrarxm3vneuv",
+   "logo": ""
+  },
+  {
+   "id": "citadel-fm",
+   "name": "Citadel FM",
+   "tag": "Kano · Radio",
+   "state": "Kano",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/wunqz93ewa0uv",
+   "logo": ""
+  },
+  {
+   "id": "huda-radio-fm",
+   "name": "Huda Radio FM",
+   "tag": "Kano · Faith",
+   "state": "Kano",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/mehuc12yfnruv",
+   "logo": ""
+  },
+  {
+   "id": "kannywood-fm",
+   "name": "Kannywood FM",
+   "tag": "Kano · Music",
+   "state": "Kano",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/az1ark5jfhnvv",
+   "logo": ""
+  },
+  {
+   "id": "radio-kano-am",
+   "name": "Radio Kano Am",
+   "tag": "Kano · News & talk",
+   "state": "Kano",
+   "group": "local",
+   "genre": "news",
+   "url": "https://radiokanofm-bapson.radioca.st/stream/",
+   "logo": ""
+  },
+  {
+   "id": "rahma-radio-97-3",
+   "name": "Rahma Radio 97.3",
+   "tag": "Kano · Radio",
+   "state": "Kano",
+   "group": "local",
+   "genre": "general",
+   "url": "https://cast1.my-control-panel.com/proxy/salim1/stream",
+   "logo": ""
+  },
+  {
+   "id": "invicta-fm-98-9",
+   "name": "Invicta FM 98.9",
+   "tag": "Kaduna · Radio",
+   "state": "Kaduna",
+   "group": "local",
+   "genre": "general",
+   "url": "https://media2.streambrothers.com:2020/stream/8098/;",
+   "logo": ""
+  },
+  {
+   "id": "liberty-radio-kaduna",
+   "name": "Liberty Radio Kaduna",
+   "tag": "Kaduna · News & talk",
+   "state": "Kaduna",
+   "group": "local",
+   "genre": "news",
+   "url": "https://stream.zeno.fm/6adwuq9pxs8uv",
+   "logo": ""
+  },
+  {
+   "id": "radio-nigeria-supreme",
+   "name": "Radio Nigeria Supreme",
+   "tag": "Kaduna · News & talk",
+   "state": "Kaduna",
+   "group": "local",
+   "genre": "news",
+   "url": "http://cast1.my-control-panel.com:8998/;",
+   "logo": ""
+  },
+  {
+   "id": "royal-93-3-fm",
+   "name": "Royal 93.3 FM",
+   "tag": "Kaduna · Radio",
+   "state": "Kaduna",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a8.asurahosting.com:7270/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "tashar-yanci-103-1",
+   "name": "Tashar ’Yanci 103.1",
+   "tag": "Kaduna · Radio",
+   "state": "Kaduna",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/n8d9x7g5qtzuv",
+   "logo": ""
+  },
+  {
+   "id": "farinwata-fm-katsina",
+   "name": "Farinwata FM Katsina",
+   "tag": "Katsina · Radio",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/lvsirvjqarqvv",
+   "logo": ""
+  },
+  {
+   "id": "funtua-fm",
+   "name": "Funtua FM",
+   "tag": "Katsina · Radio",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/g46vmwy7rs8uv",
+   "logo": ""
+  },
+  {
+   "id": "gram-fm-katsina",
+   "name": "Gram FM Katsina",
+   "tag": "Katsina · Radio",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/85lllenmhtuuv",
+   "logo": ""
+  },
+  {
+   "id": "ktrs-katsina",
+   "name": "KTRS Katsina",
+   "tag": "Katsina · Radio",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.edus.ng/listen/ktrs/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "legend-fm-98-7",
+   "name": "Legend FM 98.7",
+   "tag": "Katsina · Radio",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/cay110vfguhvv",
+   "logo": ""
+  },
+  {
+   "id": "martaba-88-9-fm",
+   "name": "Martaba 88.9 FM",
+   "tag": "Katsina · Radio",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/hy0mu2bbawpuv",
+   "logo": ""
+  },
+  {
+   "id": "qur-an-tv-katsina",
+   "name": "Qur'an TV Katsina",
+   "tag": "Katsina · Faith",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/mzaqrapte5hvv",
+   "logo": ""
+  },
+  {
+   "id": "raypower-fm-katsina",
+   "name": "Raypower FM Katsina",
+   "tag": "Katsina · Radio",
+   "state": "Katsina",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/rnjkygwochgvv",
+   "logo": ""
+  },
+  {
+   "id": "alfijir-radio-sokoto",
+   "name": "Alfijir Radio Sokoto",
+   "tag": "Sokoto · Radio",
+   "state": "Sokoto",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/kpjwzvjjhuutv",
+   "logo": ""
+  },
+  {
+   "id": "caliphate-radio-sokoto",
+   "name": "Caliphate Radio Sokoto",
+   "tag": "Sokoto · Radio",
+   "state": "Sokoto",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/bnq5dg3eqchvv",
+   "logo": ""
+  },
+  {
+   "id": "kafital-abuja-sokoto",
+   "name": "Kafital Abuja / Sokoto",
+   "tag": "Sokoto · Radio",
+   "state": "Sokoto",
+   "group": "local",
+   "genre": "general",
+   "url": "https://cast4.asurahosting.com/proxy/radioni1/stream",
+   "logo": ""
+  },
+  {
+   "id": "radio-pride-fm",
+   "name": "Radio Pride FM",
+   "tag": "Zamfara · Radio",
+   "state": "Zamfara",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/orfxr5apziuvv",
+   "logo": ""
+  },
+  {
+   "id": "eagle-radio-96-5-fm",
+   "name": "Eagle Radio 96.5 FM",
+   "tag": "Bauchi · Radio",
+   "state": "Bauchi",
+   "group": "local",
+   "genre": "general",
+   "url": "https://usa14.fastcast4u.com/proxy/eaglefmbau?mp=/1",
+   "logo": ""
+  },
+  {
+   "id": "globe-fm-98-5",
+   "name": "Globe FM 98.5",
+   "tag": "Bauchi · Radio",
+   "state": "Bauchi",
+   "group": "local",
+   "genre": "general",
+   "url": "https://golive.abdultechltd.com/listen/globe_fm_bauchi/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "mailantarki-radio",
+   "name": "Mailantarki Radio",
+   "tag": "Gombe · Radio",
+   "state": "Gombe",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/trigwhjeh8cvv",
+   "logo": ""
+  },
+  {
+   "id": "gabdos-fm",
+   "name": "Gabdos FM",
+   "tag": "Adamawa · Radio",
+   "state": "Adamawa",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/lass4agtad4uv",
+   "logo": ""
+  },
+  {
+   "id": "haske-fm-106-9-fm",
+   "name": "Haske FM 106.9 FM",
+   "tag": "Adamawa · Radio",
+   "state": "Adamawa",
+   "group": "local",
+   "genre": "general",
+   "url": "https://eu8.fastcast4u.com/proxy/haskefm/stream/",
+   "logo": ""
+  },
+  {
+   "id": "nas-fm-105-5-mubi",
+   "name": "NAS FM 105.5 Mubi",
+   "tag": "Adamawa · Radio",
+   "state": "Adamawa",
+   "group": "local",
+   "genre": "general",
+   "url": "https://eu8.fastcast4u.com/proxy/nasfmmubi?mp=/1",
+   "logo": ""
+  },
+  {
+   "id": "sheikh-modibbo-daifuru",
+   "name": "Sheikh Modibbo Daifuru",
+   "tag": "Adamawa · Faith",
+   "state": "Adamawa",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/glz966tijdrtv",
+   "logo": ""
+  },
+  {
+   "id": "usaku-fm-90-5",
+   "name": "Usaku FM 90.5",
+   "tag": "Adamawa · Radio",
+   "state": "Adamawa",
+   "group": "local",
+   "genre": "general",
+   "url": "https://eu8.fastcast4u.com/proxy/usakufm?mp=/1",
+   "logo": ""
+  },
+  {
+   "id": "waniltu-radio",
+   "name": "Waniltu Radio",
+   "tag": "Adamawa · Radio",
+   "state": "Adamawa",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/fk4a2gyvef9uv",
+   "logo": ""
+  },
+  {
+   "id": "ni-ima-fm-radio",
+   "name": "Ni'ima FM Radio",
+   "tag": "Yobe · Radio",
+   "state": "Yobe",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/zfcf7swg5nrvv",
+   "logo": ""
+  },
+  {
+   "id": "sahel-fm-damaturu",
+   "name": "Sahel FM Damaturu",
+   "tag": "Yobe · Radio",
+   "state": "Yobe",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/7tc90dxx77zuv",
+   "logo": ""
+  },
+  {
+   "id": "sahel-radio-am",
+   "name": "Sahel Radio AM",
+   "tag": "Yobe · Radio",
+   "state": "Yobe",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/yy0uch59d8zuv",
+   "logo": ""
+  },
+  {
+   "id": "brtv-radio",
+   "name": "BRTV Radio",
+   "tag": "Borno · Radio",
+   "state": "Borno",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.sternhost.com:8300/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "peace-fm-102-5",
+   "name": "Peace FM 102.5",
+   "tag": "Borno · Radio",
+   "state": "Borno",
+   "group": "local",
+   "genre": "general",
+   "url": "https://peacefm-bapson.radioca.st/stream",
+   "logo": ""
+  },
+  {
+   "id": "haske-fm-jalingo",
+   "name": "Haske FM Jalingo",
+   "tag": "Taraba · Radio",
+   "state": "Taraba",
+   "group": "local",
+   "genre": "general",
+   "url": "https://eu8.fastcast4u.com/proxy/haskefm?mp=/1",
+   "logo": ""
+  },
+  {
+   "id": "rock-fm-92-3-jalingo",
+   "name": "Rock FM 92.3 Jalingo",
+   "tag": "Taraba · Radio",
+   "state": "Taraba",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/2f8pycxvhrhvv",
+   "logo": ""
+  },
+  {
+   "id": "christovibes",
+   "name": "Christovibes",
+   "tag": "Plateau · Faith",
+   "state": "Plateau",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://c8.radioboss.fm:8037/stream",
+   "logo": ""
+  },
+  {
+   "id": "jay-101-9-fm",
+   "name": "Jay 101.9 FM",
+   "tag": "Plateau · Radio",
+   "state": "Plateau",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream2.rcast.net/69640/",
+   "logo": ""
+  },
+  {
+   "id": "radio-elwa-jos",
+   "name": "Radio Elwa Jos",
+   "tag": "Plateau · Faith",
+   "state": "Plateau",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.rcast.net/68336",
+   "logo": ""
+  },
+  {
+   "id": "nbs-lafia-fm",
+   "name": "NBS Lafia FM",
+   "tag": "Nasarawa · Radio",
+   "state": "Nasarawa",
+   "group": "local",
+   "genre": "general",
+   "url": "https://nbsradio1.radioca.st/;",
+   "logo": ""
+  },
+  {
+   "id": "option-92-3-fm-akwanga",
+   "name": "Option 92.3 FM Akwanga",
+   "tag": "Nasarawa · Radio",
+   "state": "Nasarawa",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/l2ymvbv4ffquv",
+   "logo": ""
+  },
+  {
+   "id": "num-campus-radio",
+   "name": "NUM Campus Radio",
+   "tag": "Niger · Radio",
+   "state": "Niger",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/7y2dwfwn0lvvv",
+   "logo": ""
+  },
+  {
+   "id": "search-fm-92-3",
+   "name": "Search FM 92.3",
+   "tag": "Niger · News & talk",
+   "state": "Niger",
+   "group": "local",
+   "genre": "news",
+   "url": "https://searchfm.futminna.edu.ng/broadwave.mp3?src=1&rate=1",
+   "logo": ""
+  },
+  {
+   "id": "gerin-fm-95-5",
+   "name": "Gerin FM 95.5",
+   "tag": "Kwara · Radio",
+   "state": "Kwara",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/s52ufwun738uv",
+   "logo": ""
+  },
+  {
+   "id": "mind-fm",
+   "name": "Mind FM",
+   "tag": "Kwara · Radio",
+   "state": "Kwara",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/yqk2ynfw4tzuv",
+   "logo": ""
+  },
+  {
+   "id": "nootia-fm",
+   "name": "Nootia FM",
+   "tag": "Kwara · Radio",
+   "state": "Kwara",
+   "group": "local",
+   "genre": "general",
+   "url": "http://176.58.96.67:8001/stream",
+   "logo": ""
+  },
+  {
+   "id": "kogi-radio-94-1",
+   "name": "Kogi Radio 94.1",
+   "tag": "Kogi · Radio",
+   "state": "Kogi",
+   "group": "local",
+   "genre": "general",
+   "url": "https://streams.radio.co/scdae47edf/listen",
+   "logo": ""
+  },
+  {
+   "id": "agate-radio-1",
+   "name": "Agate Radio 1",
+   "tag": "Benue · Radio",
+   "state": "Benue",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.dananini.com/listen/agate_radio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "asking-98-5-speed-fm",
+   "name": "Asking 98.5 Speed FM",
+   "tag": "Benue · Radio",
+   "state": "Benue",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/27rqrf8542quv",
+   "logo": ""
+  },
+  {
+   "id": "asking-africana-radio",
+   "name": "Asking Africana Radio",
+   "tag": "Benue · Radio",
+   "state": "Benue",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/4pg0mepnyjnuv",
+   "logo": ""
+  },
+  {
+   "id": "asking-radio-tiv",
+   "name": "ASKiNG RADiO Tiv",
+   "tag": "Benue · Radio",
+   "state": "Benue",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/8h1ry57542quv",
+   "logo": ""
+  },
+  {
+   "id": "asking-reggae-fm",
+   "name": "Asking Reggae FM",
+   "tag": "Benue · Music",
+   "state": "Benue",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/tjqsbcreh8qtv",
+   "logo": ""
+  },
+  {
+   "id": "radio-benue-95-0",
+   "name": "Radio Benue 95.0",
+   "tag": "Benue · Radio",
+   "state": "Benue",
+   "group": "local",
+   "genre": "general",
+   "url": "https://mira.streamerr.co/listen/radio_benue_makurdi/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "star-radio",
+   "name": "Star Radio",
+   "tag": "Benue · Radio",
+   "state": "Benue",
+   "group": "local",
+   "genre": "general",
+   "url": "https://streams.radio.co/s52d8cf9ea/listen?autoplay=true",
+   "logo": ""
+  },
+  {
+   "id": "eagles-fm-102-3",
+   "name": "Eagles FM 102.3",
+   "tag": "FCT Abuja · Radio",
+   "state": "FCT Abuja",
+   "group": "local",
+   "genre": "general",
+   "url": "https://eagles1023fmabuja-atunwadigital.streamguys1.com/eagles1023fmabuja",
+   "logo": ""
+  },
+  {
+   "id": "kcity-radio",
+   "name": "KCity Radio",
+   "tag": "FCT Abuja · Radio",
+   "state": "FCT Abuja",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.gotright.net/radio/8010/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "okn-radio",
+   "name": "OKN Radio",
+   "tag": "FCT Abuja · Radio",
+   "state": "FCT Abuja",
+   "group": "local",
+   "genre": "general",
+   "url": "https://fm.imediaport.com/okn",
+   "logo": ""
+  },
+  {
+   "id": "raypower-fm-100-5",
+   "name": "Raypower FM 100.5",
+   "tag": "FCT Abuja · Radio",
+   "state": "FCT Abuja",
+   "group": "local",
+   "genre": "general",
+   "url": "https://streamlive2.hearthis.at:8000/9065169.ogg",
+   "logo": ""
+  },
+  {
+   "id": "vybz-94-5-fm",
+   "name": "Vybz 94.5 FM",
+   "tag": "FCT Abuja · Music",
+   "state": "FCT Abuja",
+   "group": "local",
+   "genre": "music",
+   "url": "https://mpc.my-control-panel.eu/stream/8138",
+   "logo": ""
+  },
+  {
+   "id": "agora-radio",
+   "name": "Agora Radio",
+   "tag": "Abia · Radio",
+   "state": "Abia",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/ddtjrzcf52tvv",
+   "logo": ""
+  },
+  {
+   "id": "bourdex-97-9-fm-abiriba",
+   "name": "Bourdex 97.9 FM Abiriba",
+   "tag": "Abia · Radio",
+   "state": "Abia",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a8.asurahosting.com:9080/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "don-103-7-fm",
+   "name": "Don 103.7 FM",
+   "tag": "Abia · Radio",
+   "state": "Abia",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a7.asurahosting.com:7290/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "ikoro-93-3-fm",
+   "name": "Ikoro 93.3 FM",
+   "tag": "Abia · Radio",
+   "state": "Abia",
+   "group": "local",
+   "genre": "general",
+   "url": "https://zikfm.radioca.st/stream.mp3",
+   "logo": ""
+  },
+  {
+   "id": "afrobeats-rising-radio",
+   "name": "Afrobeats Rising Radio",
+   "tag": "Akwa Ibom · Music",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "music",
+   "url": "https://radio.nitro-server.uk/listen/frobeatsisingadio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "afrofusion-gospel-radio",
+   "name": "Afrofusion Gospel Radio",
+   "tag": "Akwa Ibom · Faith",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://a10.asurahosting.com:7120/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "inspiration-fm-105-9",
+   "name": "Inspiration FM 105.9",
+   "tag": "Akwa Ibom · Radio",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "general",
+   "url": "https://azstream.elektranbroadcast.com/listen/ifm1059/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "memories-96-5-fm-uyo",
+   "name": "Memories 96.5 FM Uyo",
+   "tag": "Akwa Ibom · Radio",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a5.asurahosting.com:6670/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "obong-university-radio",
+   "name": "Obong University Radio",
+   "tag": "Akwa Ibom · Radio",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a10.asurahosting.com:7150/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "passion-fm-94-5",
+   "name": "Passion FM 94.5",
+   "tag": "Akwa Ibom · Radio",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "general",
+   "url": "https://edge.mixlr.com/channel/uvsal",
+   "logo": ""
+  },
+  {
+   "id": "softlife-afrofusion-radio",
+   "name": "Softlife Afrofusion Radio",
+   "tag": "Akwa Ibom · Music",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "music",
+   "url": "https://a10.asurahosting.com:7540/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "tangsio-radio-102-7-fm",
+   "name": "Tangsio Radio 102.7 FM",
+   "tag": "Akwa Ibom · Radio",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/ip8gzvuqsosuv",
+   "logo": ""
+  },
+  {
+   "id": "the-christ-radio-uyo",
+   "name": "The Christ Radio Uyo",
+   "tag": "Akwa Ibom · Faith",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://gracefamilymedia.radioca.st/stream",
+   "logo": ""
+  },
+  {
+   "id": "the-mixx-88-7",
+   "name": "The Mixx 88.7",
+   "tag": "Akwa Ibom · Music",
+   "state": "Akwa Ibom",
+   "group": "local",
+   "genre": "music",
+   "url": "https://s5.radio.co/s40287b6ee/listen",
+   "logo": ""
+  },
+  {
+   "id": "odenigbo-99-1-fm",
+   "name": "Odenigbo 99.1 FM",
+   "tag": "Anambra · Radio",
+   "state": "Anambra",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/vw5h7u0a4octv",
+   "logo": ""
+  },
+  {
+   "id": "canaan-city",
+   "name": "Canaan City",
+   "tag": "Cross River · Faith",
+   "state": "Cross River",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/70h6wiobd52tv",
+   "logo": ""
+  },
+  {
+   "id": "firstcom-radio-tv",
+   "name": "FirstCom Radio Tv",
+   "tag": "Cross River · Radio",
+   "state": "Cross River",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/jkgorenz1flvv",
+   "logo": ""
+  },
+  {
+   "id": "hit-fm",
+   "name": "Hit FM",
+   "tag": "Cross River · Radio",
+   "state": "Cross River",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream2.voltsradio.com/listen/hit_95.9fm/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "klickable-radio",
+   "name": "Klickable Radio",
+   "tag": "Cross River · Radio",
+   "state": "Cross River",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/ck08syfqqbfvv",
+   "logo": ""
+  },
+  {
+   "id": "shining-light-christian-radio",
+   "name": "Shining Light Christian Radio",
+   "tag": "Cross River · Faith",
+   "state": "Cross River",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/8a1n2pveys8uv",
+   "logo": ""
+  },
+  {
+   "id": "unical-rain-calabar",
+   "name": "Unical Rain Calabar",
+   "tag": "Cross River · Radio",
+   "state": "Cross River",
+   "group": "local",
+   "genre": "general",
+   "url": "https://rain.yrka.app/unical",
+   "logo": ""
+  },
+  {
+   "id": "ccn-radio",
+   "name": "CCN Radio",
+   "tag": "Delta · Radio",
+   "state": "Delta",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/kioo6nxcx3ivv",
+   "logo": ""
+  },
+  {
+   "id": "crown-fm-warri",
+   "name": "Crown FM Warri",
+   "tag": "Delta · Radio",
+   "state": "Delta",
+   "group": "local",
+   "genre": "general",
+   "url": "https://streaming.broadcastradio.com:10535/crownfmwarri",
+   "logo": ""
+  },
+  {
+   "id": "dbs-asaba-radio",
+   "name": "DBS Asaba Radio",
+   "tag": "Delta · Radio",
+   "state": "Delta",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a3.asurahosting.com:6610/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "ebbs-salt-fm",
+   "name": "EBBS Salt FM",
+   "tag": "Ebonyi · Radio",
+   "state": "Ebonyi",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/5zuk34hxhrhvv",
+   "logo": ""
+  },
+  {
+   "id": "inform-me-radio",
+   "name": "Inform Me Radio",
+   "tag": "Edo · News & talk",
+   "state": "Edo",
+   "group": "local",
+   "genre": "news",
+   "url": "http://stream.zeno.fm/ta1fke6sz1zuv",
+   "logo": ""
+  },
+  {
+   "id": "africa-music-radio",
+   "name": "Africa Music Radio",
+   "tag": "Ekiti · Music",
+   "state": "Ekiti",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/g6dyy3p37p8uv",
+   "logo": ""
+  },
+  {
+   "id": "ayoba-fm-95-1-ekiti",
+   "name": "Ayoba FM 95.1 Ekiti",
+   "tag": "Ekiti · Radio",
+   "state": "Ekiti",
+   "group": "local",
+   "genre": "general",
+   "url": "https://phoebe.streamerr.co:2810/;",
+   "logo": ""
+  },
+  {
+   "id": "christ-emissaries-radio",
+   "name": "Christ Emissaries Radio",
+   "tag": "Ekiti · Faith",
+   "state": "Ekiti",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/ewe5guf3trhvv",
+   "logo": ""
+  },
+  {
+   "id": "ekiti-radio-91-5",
+   "name": "Ekiti Radio 91.5",
+   "tag": "Ekiti · Radio",
+   "state": "Ekiti",
+   "group": "local",
+   "genre": "general",
+   "url": "https://cast5.asurahosting.com/proxy/myplanet/stream",
+   "logo": ""
+  },
+  {
+   "id": "fresh-106-9-fm-ekiti",
+   "name": "Fresh 106.9 FM Ekiti",
+   "tag": "Ekiti · Music",
+   "state": "Ekiti",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/4qmtcx9an0quv",
+   "logo": ""
+  },
+  {
+   "id": "madas-radio-90-5-fm",
+   "name": "Madas Radio 90.5 FM",
+   "tag": "Ekiti · Radio",
+   "state": "Ekiti",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a11.asurahosting.com:7170/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "esbs-sunrise-96-1-fm",
+   "name": "ESBS Sunrise 96.1 FM",
+   "tag": "Enugu · Radio",
+   "state": "Enugu",
+   "group": "local",
+   "genre": "general",
+   "url": "https://cast3.asurahosting.com/proxy/esbsfmen/stream",
+   "logo": ""
+  },
+  {
+   "id": "primespots-fm",
+   "name": "Primespots FM",
+   "tag": "Enugu · Radio",
+   "state": "Enugu",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a3.asurahosting.com:7090/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "solid-fm-enugu",
+   "name": "Solid FM Enugu",
+   "tag": "Enugu · Radio",
+   "state": "Enugu",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/3tmklfcrwlyvv",
+   "logo": ""
+  },
+  {
+   "id": "the-lion-fm",
+   "name": "The Lion FM",
+   "tag": "Enugu · Radio",
+   "state": "Enugu",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.radiojar.com/k9uw1tyr7x8uv",
+   "logo": ""
+  },
+  {
+   "id": "urban-radio-enugu",
+   "name": "Urban Radio Enugu",
+   "tag": "Enugu · Radio",
+   "state": "Enugu",
+   "group": "local",
+   "genre": "general",
+   "url": "https://edge.mixlr.com/channel/cfldr",
+   "logo": ""
+  },
+  {
+   "id": "1radio-oguta-community",
+   "name": "1Radio Oguta - Community",
+   "tag": "Imo · Radio",
+   "state": "Imo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://fm.imediaport.com/1radio.oguta",
+   "logo": ""
+  },
+  {
+   "id": "groove-98-1-fm",
+   "name": "Groove 98.1 FM",
+   "tag": "Imo · Music",
+   "state": "Imo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/ii6gvsu4evfvv",
+   "logo": ""
+  },
+  {
+   "id": "myradio-101-1-fm",
+   "name": "MyRadio 101.1 FM",
+   "tag": "Imo · Radio",
+   "state": "Imo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.sternhost.com:8330/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "radio-east",
+   "name": "Radio East",
+   "tag": "Imo · Radio",
+   "state": "Imo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/7f4w4us5wp8uv",
+   "logo": ""
+  },
+  {
+   "id": "soundbite-internet-radio",
+   "name": "Soundbite Internet Radio",
+   "tag": "Imo · Music",
+   "state": "Imo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/iwowcofu7eduv",
+   "logo": ""
+  },
+  {
+   "id": "toast-90-3-fm",
+   "name": "Toast 90.3 FM",
+   "tag": "Imo · Radio",
+   "state": "Imo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://toastfmo-gecko.radioca.st/stream",
+   "logo": ""
+  },
+  {
+   "id": "truth-generation",
+   "name": "Truth Generation",
+   "tag": "Imo · Radio",
+   "state": "Imo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/2fw0kzw2ynhvv",
+   "logo": ""
+  },
+  {
+   "id": "voice-of-hope-africa",
+   "name": "Voice of Hope Africa",
+   "tag": "Imo · Faith",
+   "state": "Imo",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://fm.imediaport.com/voha",
+   "logo": ""
+  },
+  {
+   "id": "air-gospel",
+   "name": "Air Gospel",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/qkgrhugy908uv",
+   "logo": ""
+  },
+  {
+   "id": "air-radio",
+   "name": "Air Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/xu7hp12tzv8uv",
+   "logo": ""
+  },
+  {
+   "id": "amenradio",
+   "name": "AmenRadio",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://eu3.fastcast4u.com/proxy/amenradi?mp=/stream",
+   "logo": ""
+  },
+  {
+   "id": "apostolic-church",
+   "name": "Apostolic Church",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://radio.apostolicfaithweca.org/listen/afm_weca/lowest.mp3",
+   "logo": ""
+  },
+  {
+   "id": "bond-92-9-fm",
+   "name": "Bond 92.9 FM",
+   "tag": "Lagos · News & talk",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "news",
+   "url": "https://go.webgateready.com/bondfm",
+   "logo": "",
+   "alt": "https://go.webgateready.com/bondfm/radio.mp3"
+  },
+  {
+   "id": "box-afrofusion-naija",
+   "name": "BOX : Afrofusion Naija",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "https://boxradio-edge-07.streamafrica.net/naija",
+   "logo": ""
+  },
+  {
+   "id": "bride-radio",
+   "name": "Bride Radio",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://usa7.fastcast4u.com/proxy/thebride?mp=/1",
+   "logo": ""
+  },
+  {
+   "id": "brila-fm-88-9",
+   "name": "Brila FM 88.9",
+   "tag": "Lagos · Sports",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "sports",
+   "url": "https://brilafm-atunwadigital.streamguys1.com/brilafm",
+   "logo": ""
+  },
+  {
+   "id": "cfaith-radio-network",
+   "name": "Cfaith Radio Network",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://cfaith.radioca.st/stream/",
+   "logo": ""
+  },
+  {
+   "id": "classic-fm-97-3",
+   "name": "Classic FM 97.3",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "https://classicfmlagos-atunwadigital.streamguys1.com/classicfmlagos",
+   "logo": ""
+  },
+  {
+   "id": "clean-fm",
+   "name": "Clean FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/r8zpbx7e6f8uv",
+   "logo": ""
+  },
+  {
+   "id": "cool-fm",
+   "name": "Cool FM",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "https://coolfmlagos969-atunwadigital.streamguys1.com/coolfmlagos969",
+   "logo": ""
+  },
+  {
+   "id": "dclm-radio",
+   "name": "DCLM Radio",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://airtime.dclm.org/radio/8000/live",
+   "logo": ""
+  },
+  {
+   "id": "dclm-yoruba",
+   "name": "DCLM Yoruba",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://airtime.dclm.org/radio/8060/yoruba",
+   "logo": ""
+  },
+  {
+   "id": "dear-oma-netwok",
+   "name": "Dear Oma Netwok",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/vx4y404zumzuv",
+   "logo": ""
+  },
+  {
+   "id": "frcn-radio-one-103-5-fm-lagos",
+   "name": "FRCN Radio One 103.5 FM - Lagos",
+   "tag": "Lagos · News & talk",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "news",
+   "url": "https://go.webgateready.com/radioonefm/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "glory-vibes-radio",
+   "name": "Glory Vibes Radio",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/0qdz39e47zhvv",
+   "logo": ""
+  },
+  {
+   "id": "glowbroadcasting",
+   "name": "GlowBroadcasting",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/dh2fca7k268uv",
+   "logo": ""
+  },
+  {
+   "id": "goradio",
+   "name": "GoRadio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://online.goradio.com.ng/listen/gr/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "great-light-radio",
+   "name": "Great Light Radio",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/n7dcphg4i0quv",
+   "logo": ""
+  },
+  {
+   "id": "green-radio",
+   "name": "Green Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://servidor17.brlogic.com:7940/live",
+   "logo": ""
+  },
+  {
+   "id": "hallmark-radio",
+   "name": "Hallmark Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "http://51.255.235.165/proxy/hallmarkradio?mp=/stream",
+   "logo": ""
+  },
+  {
+   "id": "insight-radio",
+   "name": "Insight Radio",
+   "tag": "Lagos · News & talk",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "news",
+   "url": "https://a4.asurahosting.com:6860/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "inspiration-fm-92-3-lagos",
+   "name": "Inspiration FM 92.3 Lagos",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://azstream.elektranbroadcast.com/listen/ifm923/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "iplay-radio",
+   "name": "iPLAY Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/5nrvuy1uawzuv",
+   "logo": ""
+  },
+  {
+   "id": "jireh-gospel",
+   "name": "Jireh Gospel",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://jirehradio.out.airtime.pro/jirehradio_a",
+   "logo": ""
+  },
+  {
+   "id": "kabiesi-radio",
+   "name": "Kabiesi Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/2z28rbvndkeuv",
+   "logo": ""
+  },
+  {
+   "id": "kam-radio",
+   "name": "KAM Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a5.asurahosting.com:7370/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "konga-103-7-fm",
+   "name": "Konga 103.7 FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://lunar.citrus3.com:8124/stream",
+   "logo": ""
+  },
+  {
+   "id": "lagoon-radio",
+   "name": "Lagoon Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://streams.radio.co/s704a86cbe/listen?hash=1571325825949.mp3",
+   "logo": "",
+   "alt": "https://streams.radio.co/s704a86cbe/listen"
+  },
+  {
+   "id": "lagos-jump-radio",
+   "name": "Lagos Jump Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.lagosjumpradio.com/listen/lagosjump_radio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "lasgidi-90-1-fm",
+   "name": "Lasgidi 90.1 FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://azstream.elektranbroadcast.com/listen/lasgidi901/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "logos-talk-fm-91-3",
+   "name": "Logos Talk FM 91.3",
+   "tag": "Lagos · News & talk",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "news",
+   "url": "https://lagostalks-atunwadigital.streamguys1.com/lagostalks",
+   "logo": ""
+  },
+  {
+   "id": "mainland-98-3-fm",
+   "name": "Mainland 98.3 FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.brainioustech.com/listen/mainlandfm/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "major-fm",
+   "name": "Major FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "http://stream.zeno.fm/pkza99xshkhvv",
+   "logo": ""
+  },
+  {
+   "id": "metro-fm-lagos",
+   "name": "Metro FM Lagos",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://go.webgateready.com/metrofm/radio.mp3",
+   "logo": "",
+   "alt": "https://go.webgateready.com/metrofm"
+  },
+  {
+   "id": "naija-fm-102-7",
+   "name": "Naija FM 102.7",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://naijafmlagos-atunwadigital.streamguys1.com/naijafmlagos",
+   "logo": ""
+  },
+  {
+   "id": "naija-gospel-radio",
+   "name": "Naija Gospel Radio",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://radio.i-churchresources.com/listen/naija_gospel_radio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "naija-hits-fm",
+   "name": "Naija Hits FM",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/thbqnu2wvmzuv",
+   "logo": ""
+  },
+  {
+   "id": "naijatastic-radio",
+   "name": "Naijatastic Radio",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "https://naijatastic.stream.laut.fm/naijatastic",
+   "logo": ""
+  },
+  {
+   "id": "nigerian-gospel-music-radio",
+   "name": "Nigerian Gospel Music Radio",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "http://stream.zeno.fm/3fmqr74a7f8uv",
+   "logo": "",
+   "alt": "https://stream.zeno.fm/3fmqr74a7f8uv"
+  },
+  {
+   "id": "radio-jusmen-105-7-fm",
+   "name": "Radio Jusmen 105.7 FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://servidor19.brlogic.com:7158/live",
+   "logo": ""
+  },
+  {
+   "id": "radio-now-95-3-fm",
+   "name": "Radio Now 95.3 FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radionow-atunwadigital.streamguys1.com/radionow",
+   "logo": ""
+  },
+  {
+   "id": "rhythm-93-7-fm-lagos",
+   "name": "Rhythm 93.7 FM Lagos",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "https://rhythmfmlagos-atunwadigital.streamguys1.com/rhythmfmlagos",
+   "logo": ""
+  },
+  {
+   "id": "seasoned-apologist",
+   "name": "Seasoned Apologist",
+   "tag": "Lagos · Faith",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://servidor28.brlogic.com:7024/live",
+   "logo": ""
+  },
+  {
+   "id": "smooth-fm",
+   "name": "Smooth FM",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "http://smoothlive.smooth981.fm:8000/smoothlivefm128",
+   "logo": ""
+  },
+  {
+   "id": "soar-radio",
+   "name": "Soar Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/1c64s8r19nhvv",
+   "logo": ""
+  },
+  {
+   "id": "sports-radio-brila-fm",
+   "name": "Sports Radio Brila FM",
+   "tag": "Lagos · Sports",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "sports",
+   "url": "https://atunwadigital.streamguys1.com/brilafm",
+   "logo": ""
+  },
+  {
+   "id": "super-92-7-fm",
+   "name": "Super 92.7 FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.superfm963.com/proxy/superfmlagos/stream",
+   "logo": ""
+  },
+  {
+   "id": "tgz-africa-radio",
+   "name": "TGz Africa Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/1bhcy85shy8uv",
+   "logo": ""
+  },
+  {
+   "id": "the-beat-99-9-fm-lagos",
+   "name": "The Beat 99.9 FM - Lagos",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "http://beatfmlagos.atunwadigital.streamguys1.com/beatfmlagos",
+   "logo": ""
+  },
+  {
+   "id": "the-scar-radio",
+   "name": "The Scar Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://443-1.autopo.st/189/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "unilag-103-1-fm",
+   "name": "Unilag 103.1 FM",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.voltsradio.com/listen/unilag_radio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "vogue-play-radio-lagos",
+   "name": "Vogue Play Radio Lagos",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/1bec6eab508uv",
+   "logo": ""
+  },
+  {
+   "id": "wazobia-fm-lagos",
+   "name": "Wazobia FM: Lagos",
+   "tag": "Lagos · Music",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "music",
+   "url": "https://wazobiafmlagos951-atunwadigital.streamguys1.com/wazobiafmlagos951",
+   "logo": ""
+  },
+  {
+   "id": "weradionlinestudio",
+   "name": "WeradionLineStudio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/d2r3s47k1wzuv",
+   "logo": ""
+  },
+  {
+   "id": "wfm-91-7",
+   "name": "WFM 91.7",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "http://s28.myradiostream.com:11618/listen.mp3",
+   "logo": ""
+  },
+  {
+   "id": "women-radio-91-7",
+   "name": "Women Radio 91.7",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://s28.myradiostream.com/11618/listen.mp3",
+   "logo": ""
+  },
+  {
+   "id": "zunes-radio",
+   "name": "Zunes Radio",
+   "tag": "Lagos · Radio",
+   "state": "Lagos",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/7vfrddbzvhhvv",
+   "logo": ""
+  },
+  {
+   "id": "apostolic-flame-radio",
+   "name": "Apostolic Flame Radio",
+   "tag": "Ogun · Faith",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://hoth.alonhosting.com:1695/stream",
+   "logo": ""
+  },
+  {
+   "id": "complete-impact-radio",
+   "name": "Complete Impact Radio",
+   "tag": "Ogun · Radio",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/5bde964swk8uv",
+   "logo": ""
+  },
+  {
+   "id": "diligent-entrepreneurship-radio",
+   "name": "Diligent Entrepreneurship Radio",
+   "tag": "Ogun · Radio",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/qqpquey0xwzuv",
+   "logo": ""
+  },
+  {
+   "id": "eagle-7-sports-radio-103-7-fm",
+   "name": "Eagle 7 Sports Radio 103.7 FM",
+   "tag": "Ogun · Sports",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "sports",
+   "url": "https://eagle7fm-atunwadigital.streamguys1.com/eagle7fm",
+   "logo": ""
+  },
+  {
+   "id": "melody-tone-radio",
+   "name": "Melody Tone Radio",
+   "tag": "Ogun · Music",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/f4dldghdy9cuv",
+   "logo": ""
+  },
+  {
+   "id": "smash-fm-88-1",
+   "name": "Smash FM 88.1",
+   "tag": "Ogun · Radio",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://s6.yesstreaming.net:18024/stream",
+   "logo": ""
+  },
+  {
+   "id": "splash-fm-abeokuta",
+   "name": "Splash FM Abeokuta",
+   "tag": "Ogun · Radio",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/m9x6zr5trp8uv",
+   "logo": ""
+  },
+  {
+   "id": "tatafo-fm",
+   "name": "Tatafo FM",
+   "tag": "Ogun · Radio",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://pro06.caster.fm:8050/radio",
+   "logo": ""
+  },
+  {
+   "id": "the-fushys-radio",
+   "name": "The Fushys Radio",
+   "tag": "Ogun · Radio",
+   "state": "Ogun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/7hpwpqyk4f8uv",
+   "logo": ""
+  },
+  {
+   "id": "bmc-radio",
+   "name": "BMC Radio",
+   "tag": "Ondo · Radio",
+   "state": "Ondo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/nbryaaxbdm0uv",
+   "logo": ""
+  },
+  {
+   "id": "crests-106-1-fm",
+   "name": "Crests 106.1 FM",
+   "tag": "Ondo · Radio",
+   "state": "Ondo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/9cgtkwg3teruv",
+   "logo": ""
+  },
+  {
+   "id": "dvc-radio",
+   "name": "DVC Radio",
+   "tag": "Ondo · Radio",
+   "state": "Ondo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/9dxhc51w0nhvv",
+   "logo": ""
+  },
+  {
+   "id": "orange-fm",
+   "name": "Orange FM",
+   "tag": "Ondo · Radio",
+   "state": "Ondo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/1pewbmv6whruv",
+   "logo": ""
+  },
+  {
+   "id": "viral-radio-98-5-fm",
+   "name": "Viral Radio 98.5 FM",
+   "tag": "Ondo · Radio",
+   "state": "Ondo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a11.asurahosting.com:8170/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "aburi-special-radio",
+   "name": "Aburi Special Radio",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/de3orq1kiu1tv",
+   "logo": ""
+  },
+  {
+   "id": "ayekooto-88-3-fm",
+   "name": "Ayekooto 88.3 FM",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/s0ukxwtdf0hvv",
+   "logo": ""
+  },
+  {
+   "id": "born-fm",
+   "name": "Born FM",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/l85y1w59wq5tv",
+   "logo": ""
+  },
+  {
+   "id": "chosen-disciples-radio",
+   "name": "Chosen Disciples Radio",
+   "tag": "Osun · Faith",
+   "state": "Osun",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/u1sdh9jqzlstv",
+   "logo": ""
+  },
+  {
+   "id": "exv-radio",
+   "name": "EXV Radio",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/albyyxzsvryuv",
+   "logo": ""
+  },
+  {
+   "id": "flomayrad-radio",
+   "name": "Flomayrad Radio",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/rgkplim9gcltv",
+   "logo": ""
+  },
+  {
+   "id": "ogo-radio-iwo",
+   "name": "Ogo Radio Iwo",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/sugfbxsa14euv",
+   "logo": ""
+  },
+  {
+   "id": "osbc-living-spring-fm",
+   "name": "OSBC Living Spring FM",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/25h1zhpwpfhvv",
+   "logo": ""
+  },
+  {
+   "id": "rave-91-7-fm",
+   "name": "Rave 91.7 FM",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/uuk8dubhg6quv",
+   "logo": ""
+  },
+  {
+   "id": "trove-radio-station",
+   "name": "Trove Radio Station",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/c4ghegiwnkcvv",
+   "logo": ""
+  },
+  {
+   "id": "wura-radio",
+   "name": "Wura Radio",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/1glmxx6mahztv",
+   "logo": ""
+  },
+  {
+   "id": "young-fm-osun-oshogbo",
+   "name": "Young FM Osun Oshogbo",
+   "tag": "Osun · Radio",
+   "state": "Osun",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/9g79pcuqaxquv",
+   "logo": ""
+  },
+  {
+   "id": "adecom-college-radio",
+   "name": "Adecom College Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/fc0zahwnbd0uv",
+   "logo": ""
+  },
+  {
+   "id": "afrinaijaradio",
+   "name": "Afrinaijaradio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/6nspmkmsknbuv",
+   "logo": ""
+  },
+  {
+   "id": "almond-94-3-fm",
+   "name": "Almond 94.3 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://centova57.instainternet.com/proxy/almond?mp=/stream",
+   "logo": ""
+  },
+  {
+   "id": "aloore-radio",
+   "name": "Aloore Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/0zmegeqw6hhvv",
+   "logo": ""
+  },
+  {
+   "id": "apala-radio",
+   "name": "Apala Radio",
+   "tag": "Oyo · Music",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/fqcszwwxra0uv",
+   "logo": ""
+  },
+  {
+   "id": "arole-radio",
+   "name": "Arole Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/37sweh6h7tzuv",
+   "logo": ""
+  },
+  {
+   "id": "blast-98-3-fm-urban",
+   "name": "Blast 98.3 FM Urban",
+   "tag": "Oyo · Music",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/94a8u4h2uhhvv",
+   "logo": ""
+  },
+  {
+   "id": "crest-91-1-fm-ibadan",
+   "name": "Crest 91.1 FM Ibadan",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/qvudrrg5tasvv",
+   "logo": ""
+  },
+  {
+   "id": "crests-91-1-fm",
+   "name": "Crests 91.1 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/jnvqt7a76qnuv",
+   "logo": ""
+  },
+  {
+   "id": "diamond-101-1-fm",
+   "name": "Diamond 101.1 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://cast1.asurahosting.com/proxy/brightb1/stream",
+   "logo": ""
+  },
+  {
+   "id": "eob-live-radio",
+   "name": "EOB Live Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/tvnkn6ayxc9uv",
+   "logo": ""
+  },
+  {
+   "id": "fresh-105-9-fm",
+   "name": "Fresh 105.9 FM",
+   "tag": "Oyo · Music",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/e9x2n97b9uduv",
+   "logo": "",
+   "alt": "https://stream.zenolive.com/e9x2n97b9uduv"
+  },
+  {
+   "id": "great-dream-radio",
+   "name": "Great Dream Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://phoebe.streamerr.co:3525/stream",
+   "logo": ""
+  },
+  {
+   "id": "gvbn-radio-igem-radio",
+   "name": "GVBN Radio (Igem Radio)",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/bzgg1f142mzuv",
+   "logo": ""
+  },
+  {
+   "id": "iri-96-1-fm",
+   "name": "Iri 96.1 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/89cx65r7rxhvv",
+   "logo": ""
+  },
+  {
+   "id": "jamz-100-1-fm-ibadan",
+   "name": "Jamz 100.1 FM Ibadan",
+   "tag": "Oyo · Music",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://live.ibidtech.com/listen/jamz_fm/live.mp3",
+   "logo": ""
+  },
+  {
+   "id": "krucial-reggae-radio",
+   "name": "Krucial Reggae Radio",
+   "tag": "Oyo · Music",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://stream.zeno.fm/g8wkbpm3mceuv",
+   "logo": ""
+  },
+  {
+   "id": "lagelu-fm-96-7",
+   "name": "Lagelu FM 96.7",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://edge.mixlr.com/channel/wupzh",
+   "logo": ""
+  },
+  {
+   "id": "life-experience-radio",
+   "name": "Life Experience Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/c1sv4xcyhm0uv",
+   "logo": ""
+  },
+  {
+   "id": "melody",
+   "name": "Melody",
+   "tag": "Oyo · Music",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "music",
+   "url": "https://radio.sternhost.com:8350/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "noble-107-1-fm",
+   "name": "Noble 107.1 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/ysuxkw05e4duv",
+   "logo": ""
+  },
+  {
+   "id": "oferure-radio",
+   "name": "Oferure Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://eu9.fastcast4u.com/proxy/ihwilson?mp=/1",
+   "logo": ""
+  },
+  {
+   "id": "oik-radio",
+   "name": "OIK Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/r70zfr5na8zuv",
+   "logo": ""
+  },
+  {
+   "id": "otitolagba-radio",
+   "name": "Otitolagba Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/8n5tyfhnsuhvv",
+   "logo": ""
+  },
+  {
+   "id": "outstanding-radio",
+   "name": "Outstanding Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/aafdwnvhzchvv",
+   "logo": ""
+  },
+  {
+   "id": "oyscatech-sug-campus-radio",
+   "name": "Oyscatech Sug Campus Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/mffahiwezewuv",
+   "logo": ""
+  },
+  {
+   "id": "paf-radio",
+   "name": "PAF Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/px2z1cd99f0uv",
+   "logo": ""
+  },
+  {
+   "id": "petals-fm",
+   "name": "Petals FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.fmmaria.com:8070/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "prince-89-7-fm",
+   "name": "Prince 89.7 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://cast5.my-control-panel.com/proxy/princefm/stream",
+   "logo": ""
+  },
+  {
+   "id": "radio-32fm-94-9-ibadan",
+   "name": "Radio 32FM - 94.9 - Ibadan",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://edge.mixlr.com/channel/zbfuy",
+   "logo": ""
+  },
+  {
+   "id": "radio-iita-88-5-fm",
+   "name": "Radio IITA 88.5 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://s3.radio.co/sb3fb8fe8d/listen",
+   "logo": ""
+  },
+  {
+   "id": "roj-radio",
+   "name": "ROJ Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/p2h75nznp2zuv",
+   "logo": ""
+  },
+  {
+   "id": "space-fm",
+   "name": "Space FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/79hmhafteg0uv",
+   "logo": ""
+  },
+  {
+   "id": "splash-fm-105-5",
+   "name": "Splash FM 105.5",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://edge.mixlr.com/channel/cfeki",
+   "logo": ""
+  },
+  {
+   "id": "success-105-3-fm",
+   "name": "Success 105.3 FM",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/gibm3fmdsr1uv",
+   "logo": ""
+  },
+  {
+   "id": "the-pm-radio",
+   "name": "The Pm Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/y0vppv39qs8uv",
+   "logo": ""
+  },
+  {
+   "id": "tofem-radio",
+   "name": "Tofem Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/5t6khrxyuchvv",
+   "logo": ""
+  },
+  {
+   "id": "well-radio",
+   "name": "Well Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://centova57.instainternet.com/proxy/wellsradio893?mp=/stream",
+   "logo": ""
+  },
+  {
+   "id": "wocomworld-radio",
+   "name": "Wocomworld Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/95un4seu2nhvv",
+   "logo": ""
+  },
+  {
+   "id": "yes-fm-101-7",
+   "name": "Yes FM 101.7",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/kqgbf9g3mfhvv",
+   "logo": "",
+   "alt": "https://stream.zenolive.com/kqgbf9g3mfhvv"
+  },
+  {
+   "id": "yesma-radio",
+   "name": "Yesma Radio",
+   "tag": "Oyo · Radio",
+   "state": "Oyo",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/be3uxnr067zuv",
+   "logo": ""
+  },
+  {
+   "id": "destiny-radio",
+   "name": "Destiny Radio",
+   "tag": "Rivers · Faith",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://radio.sternhost.com/listen/destiny_radio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "garden-city",
+   "name": "Garden City",
+   "tag": "Rivers · Radio",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.ifastekpanel.com:1165/stream",
+   "logo": ""
+  },
+  {
+   "id": "grace-impact",
+   "name": "Grace Impact",
+   "tag": "Rivers · Faith",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://edge.mixlr.com/channel/yilgd",
+   "logo": ""
+  },
+  {
+   "id": "kids-fm",
+   "name": "Kids FM",
+   "tag": "Rivers · Radio",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "general",
+   "url": "https://kidsfm1017portharcourt-atunwadigital.streamguys1.com/kidsfm1017portharcourt",
+   "logo": ""
+  },
+  {
+   "id": "old-time-faith",
+   "name": "Old Time Faith",
+   "tag": "Rivers · Faith",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://stream.zeno.fm/3q39f7wy2a0uv",
+   "logo": ""
+  },
+  {
+   "id": "save-a-life",
+   "name": "Save A Life",
+   "tag": "Rivers · Faith",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://a7.asurahosting.com:7360/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "treasure-98-5-fm",
+   "name": "Treasure 98.5 FM",
+   "tag": "Rivers · Radio",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "general",
+   "url": "https://www.go.webgateready.com/treasurefm",
+   "logo": ""
+  },
+  {
+   "id": "wash-99-5-fm",
+   "name": "Wash 99.5 FM",
+   "tag": "Rivers · Radio",
+   "state": "Rivers",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/ymbbyhhosiotv",
+   "logo": ""
+  },
+  {
+   "id": "adamimogo-fm",
+   "name": "Adamimogo FM",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "http://stream.zeno.fm/sywy4vua6zhvv",
+   "logo": ""
+  },
+  {
+   "id": "afrionde-afrobeat",
+   "name": "AfriOnde Afrobeat",
+   "tag": "Nigeria · Music",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "music",
+   "url": "https://live.afrionde.fr/afrionde8",
+   "logo": ""
+  },
+  {
+   "id": "asking-radio-98-5",
+   "name": "ASKiNG Radio 98.5",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/udf8tf8542quv",
+   "logo": ""
+  },
+  {
+   "id": "awoko-radio",
+   "name": "Awoko Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "http://node-05.zeno.fm/tqq99en94v8uv",
+   "logo": ""
+  },
+  {
+   "id": "ccc-worldwide-radio",
+   "name": "CCC Worldwide Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://cccworldwide.net/radio/live.mp3",
+   "logo": ""
+  },
+  {
+   "id": "dclm-radio-hausa",
+   "name": "DCLM Radio Hausa",
+   "tag": "Nigeria · Faith",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://airtime.dclm.org/radio/8070/hausa",
+   "logo": ""
+  },
+  {
+   "id": "dream-center-internet-radio",
+   "name": "Dream Center Internet Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://admin.dciradio.org/radio/8010/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "fad-fm",
+   "name": "FAD FM",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.gotright.net/listen/fadfm/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "gangan-radio",
+   "name": "GanGan Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/9reuhyz8up8uv",
+   "logo": ""
+  },
+  {
+   "id": "gospotainment-radio",
+   "name": "Gospotainment Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.gotright.net/radio/8000/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "hausa-fulani-radio",
+   "name": "Hausa Fulani Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://listen.radioking.com/radio/876181/stream/946306",
+   "logo": ""
+  },
+  {
+   "id": "impact-business-radio",
+   "name": "Impact Business Radio",
+   "tag": "Nigeria · News & talk",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "news",
+   "url": "https://radio.ibr925fm.com:8030/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "magic-fm",
+   "name": "Magic FM",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.ifastekpanel.com:1565/stream",
+   "logo": ""
+  },
+  {
+   "id": "mob-urban-radio",
+   "name": "Mob Urban Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://a13.asurahosting.com/listen/mob_urban_radio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "nagari-radio",
+   "name": "Nagari Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "http://stream.zeno.fm/287z97ksdg8uv",
+   "logo": ""
+  },
+  {
+   "id": "pidgin-radio",
+   "name": "Pidgin Radio",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.rcast.net/66702",
+   "logo": ""
+  },
+  {
+   "id": "quran-in-yoruba",
+   "name": "Quran in Yoruba",
+   "tag": "Nigeria · Faith",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://serverkw.quran-uni.com:8038/;",
+   "logo": ""
+  },
+  {
+   "id": "radiotiwa",
+   "name": "RadioTiwa",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://stream.zeno.fm/tvqvamkwe5zuv",
+   "logo": ""
+  },
+  {
+   "id": "spiritflow-sounds-radio",
+   "name": "SpiritFlow Sounds Radio",
+   "tag": "Nigeria · Faith",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "faith",
+   "url": "https://radio.spiritflowsounds.com/listen/spiritflow-sounds-radio/radio.mp3",
+   "logo": ""
+  },
+  {
+   "id": "vicinity-95-3-fm",
+   "name": "Vicinity 95.3 FM",
+   "tag": "Nigeria · Radio",
+   "state": "Nigeria",
+   "group": "local",
+   "genre": "general",
+   "url": "https://radio.fmmaria.com:8020/radio.mp3",
+   "logo": ""
+  }
+ ],
+ "podcasts": [
+  {
+   "id": "jaafar-tafsir",
+   "name": "Tafsirin Alƙur'ani",
+   "by": "Sheikh Ja'far Mahmud Adam",
+   "cat": "addini",
+   "rss": "https://anchor.fm/s/10dcf4d84/podcast/rss"
+  },
+  {
+   "id": "pantami-ramadan-tafsir",
+   "name": "Ramadan Tafsir",
+   "by": "Sheikh Isa Ali Pantami",
+   "cat": "addini",
+   "rss": "https://anchor.fm/s/101e1b3a4/podcast/rss"
+  },
+  {
+   "id": "hisnul-muslim-pantami",
+   "name": "Hisnul Muslim",
+   "by": "Sheikh Isa Ali Pantami",
+   "cat": "addini",
+   "itunesId": "1799557096"
+  },
+  {
+   "id": "birrul-walidain-pantami",
+   "name": "Birrul Walidain",
+   "by": "Sheikh Isa Ali Pantami",
+   "cat": "addini",
+   "itunesId": "1799557591"
+  },
+  {
+   "id": "albani-zaria",
+   "name": "Albani Zaria",
+   "by": "Sheikh Muhammad Auwal Albani Zaria",
+   "cat": "addini",
+   "search": "Albani Zaria",
+   "searchBy": "hajj"
+  },
+  {
+   "id": "hausa-tafseer",
+   "name": "Hausa Tafseer",
+   "by": "IlmQS",
+   "cat": "addini",
+   "itunesId": "1878321064"
+  },
+  {
+   "id": "najeriya-a-yau",
+   "name": "Najeriya a Yau",
+   "by": "Daily Trust",
+   "rss": "https://rss.buzzsprout.com/1822045.rss",
+   "cat": "labarai"
+  },
+  {
+   "id": "daga-laraba",
+   "name": "Daga Laraba",
+   "by": "Aminiya",
+   "rss": "https://rss.buzzsprout.com/1784237.rss",
+   "cat": "labarai"
+  },
+  {
+   "id": "rfi-labarai",
+   "name": "Labarai",
+   "by": "RFI Hausa",
+   "rss": "https://apis.rfi.fr/products/get_product/fov-rfi-ha-get-journaux-podcast-v2?token_application=975d23b8-7a07-11e8-9f62-005056a90194",
+   "cat": "labarai"
+  },
+  {
+   "id": "rfi-tarihin-afrika",
+   "name": "Tarihin Afrika",
+   "by": "RFI Hausa",
+   "rss": "https://apis.rfi.fr/products/get_product/rfi_getpodcast_by_nid?token_application=975d23b8-7a07-11e8-9f62-005056a90194&program.entrepriseId=WB119193-RFI-HA-20170107",
+   "cat": "labarai"
+  },
+  {
+   "id": "rfi-lafiya",
+   "name": "Lafiya Jari ce",
+   "by": "RFI Hausa",
+   "rss": "https://apis.rfi.fr/products/get_product/rfi_getpodcast_by_nid?token_application=975d23b8-7a07-11e8-9f62-005056a90194&program.entrepriseId=WB19536-RFI-HA-20100419",
+   "cat": "labarai"
+  }
+ ]
+}
