@@ -47,7 +47,6 @@
    "group": "intl",
    "genre": "news",
    "url": "https://stream.zeno.fm/8ptshqanfceuv",
-   "alt": "http://stream.zeno.fm/8ptshqanfceuv",
    "logo": "",
    "programs": [
     {
@@ -78,16 +77,6 @@
    "logo": ""
   },
   {
-   "id": "voa-hausa",
-   "name": "VOA Hausa",
-   "tag": "Voice of America · Hausa",
-   "state": "International",
-   "group": "intl",
-   "genre": "news",
-   "url": "https://voa96.akacast.akamaistream.net/7/88/437878/v1/ibb.akacast.akamaistream.net/voa96",
-   "logo": ""
-  },
-  {
    "id": "arewa-radio-93-1",
    "name": "Arewa Radio 93.1",
    "tag": "Kano · Radio",
@@ -106,7 +95,7 @@
    "state": "Kano",
    "group": "local",
    "genre": "music",
-   "url": "https://stream-42.zeno.fm/w06t1zvmnfeuv?zs=LW97eFxzTGilOvmu05kbBQ",
+   "url": "https://stream.zeno.fm/w06t1zvmnfeuv",
    "logo": "",
    "featured": true
   },
@@ -117,10 +106,9 @@
    "state": "Kano",
    "group": "local",
    "genre": "news",
-   "url": "http://stream.zeno.fm/t8bhnmek8mzuv",
+   "url": "https://stream.zeno.fm/t8bhnmek8mzuv",
    "logo": "",
-   "featured": true,
-   "alt": "https://stream.zeno.fm/t8bhnmek8mzuv"
+   "featured": true
   },
   {
    "id": "dala-fm-88-5",
@@ -129,10 +117,9 @@
    "state": "Kano",
    "group": "local",
    "genre": "general",
-   "url": "http://stream.zeno.fm/9zdvuszaanzuv",
+   "url": "https://stream.zeno.fm/9zdvuszaanzuv",
    "logo": "",
-   "featured": true,
-   "alt": "https://stream.zeno.fm/9zdvuszaanzuv"
+   "featured": true
   },
   {
    "id": "wazobia-fm-kano-95-1",
@@ -152,7 +139,7 @@
    "state": "Kano",
    "group": "local",
    "genre": "general",
-   "url": "https://stream-24.zeno.fm/zm1u715m0k0uv?zs=UQmB_h2UReWqJs7F82cAyg",
+   "url": "https://stream.zeno.fm/zm1u715m0k0uv",
    "logo": "",
    "featured": true
   },
@@ -163,7 +150,7 @@
    "state": "Kano",
    "group": "local",
    "genre": "general",
-   "url": "https://stream-37.zeno.fm/t9t8e2p3xf8uv?zs=vDjsc0rcQvWpYnx_QfARsw",
+   "url": "https://stream.zeno.fm/t9t8e2p3xf8uv",
    "logo": "",
    "featured": true,
    "alt": "https://stream.zeno.fm/sghuysm5e8zuv"
@@ -1045,7 +1032,7 @@
    "state": "Edo",
    "group": "local",
    "genre": "news",
-   "url": "http://stream.zeno.fm/ta1fke6sz1zuv",
+   "url": "https://stream.zeno.fm/ta1fke6sz1zuv",
    "logo": ""
   },
   {
@@ -1587,7 +1574,7 @@
    "state": "Lagos",
    "group": "local",
    "genre": "general",
-   "url": "http://stream.zeno.fm/pkza99xshkhvv",
+   "url": "https://stream.zeno.fm/pkza99xshkhvv",
    "logo": ""
   },
   {
@@ -1648,9 +1635,8 @@
    "state": "Lagos",
    "group": "local",
    "genre": "faith",
-   "url": "http://stream.zeno.fm/3fmqr74a7f8uv",
-   "logo": "",
-   "alt": "https://stream.zeno.fm/3fmqr74a7f8uv"
+   "url": "https://stream.zeno.fm/3fmqr74a7f8uv",
+   "logo": ""
   },
   {
    "id": "radio-jusmen-105-7-fm",
@@ -2210,8 +2196,7 @@
    "group": "local",
    "genre": "music",
    "url": "https://stream.zeno.fm/e9x2n97b9uduv",
-   "logo": "",
-   "alt": "https://stream.zenolive.com/e9x2n97b9uduv"
+   "logo": ""
   },
   {
    "id": "great-dream-radio",
@@ -2491,8 +2476,7 @@
    "group": "local",
    "genre": "general",
    "url": "https://stream.zeno.fm/kqgbf9g3mfhvv",
-   "logo": "",
-   "alt": "https://stream.zenolive.com/kqgbf9g3mfhvv"
+   "logo": ""
   },
   {
    "id": "yesma-radio",
@@ -2591,7 +2575,7 @@
    "state": "Nigeria",
    "group": "local",
    "genre": "general",
-   "url": "http://stream.zeno.fm/sywy4vua6zhvv",
+   "url": "https://stream.zeno.fm/sywy4vua6zhvv",
    "logo": ""
   },
   {
@@ -2621,7 +2605,7 @@
    "state": "Nigeria",
    "group": "local",
    "genre": "general",
-   "url": "http://node-05.zeno.fm/tqq99en94v8uv",
+   "url": "https://stream.zeno.fm/tqq99en94v8uv",
    "logo": ""
   },
   {
@@ -2731,7 +2715,7 @@
    "state": "Nigeria",
    "group": "local",
    "genre": "general",
-   "url": "http://stream.zeno.fm/287z97ksdg8uv",
+   "url": "https://stream.zeno.fm/287z97ksdg8uv",
    "logo": ""
   },
   {
@@ -2813,14 +2797,6 @@
    "by": "Sheikh Isa Ali Pantami",
    "cat": "addini",
    "itunesId": "1799557591"
-  },
-  {
-   "id": "albani-zaria",
-   "name": "Albani Zaria",
-   "by": "Sheikh Muhammad Auwal Albani Zaria",
-   "cat": "addini",
-   "search": "Albani Zaria",
-   "searchBy": "hajj"
   },
   {
    "id": "hausa-tafseer",
